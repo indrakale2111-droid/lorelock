@@ -1,0 +1,39 @@
+# Environment variables & secrets (NEVER commit real keys!)
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Credentials & private keys
+*.pem
+*.key
+*service-account*.json
+*credentials*.json
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Frontend dependencies & builds (Phase 6+)
+frontend/node_modules/
+frontend/dist/
+
+# IDEs & editors
+.vscode/
+.idea/
+
+# OS files & logs
+.DS_Store
+Thumbs.db
+*.log
+_visual_audit/

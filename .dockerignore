@@ -1,0 +1,33 @@
+# Secrets & environment files (NEVER bake credentials into container images!)
+.env
+.env.*
+*.pem
+*.key
+*service-account*.json
+*credentials*.json
+
+# Local virtual environments & dependencies
+.venv/
+venv/
+env/
+frontend/node_modules/
+frontend/dist/
+
+# Caches, tests & VCS
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.git/
+.gitignore
+.vscode/
+.idea/
+*.log
+
+# Presentation & non-runtime docs
+LoreLock_Gaming_3Slide_Deck.pptx
+docs/
+README.md
+_visual_audit/
